@@ -1,0 +1,1 @@
+This will be a guide in kickstarting a new project.
